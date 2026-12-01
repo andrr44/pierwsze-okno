@@ -7,5 +7,5 @@
         Title="Okno Andrzeja"
         Width="500" Height="300"
         WindowStartupLocation="CenterScreen">
-    <TextBlock Text="To jest moje okno" />
+    <TextBlock Text="To jest moje okno" FontSize="32" />
 </Window>
