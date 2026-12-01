@@ -6,7 +6,6 @@
         x:Class="okno.MainWindow"
         Title="Okno Andrzeja"
         Width="500" Height="300"
-        WindowStartupLocation="CenterScreen"
-        WindowState="Maximized">
-    Welcome to Avalonia!
+        WindowStartupLocation="CenterScreen">
+    To jest moje okno
 </Window>
